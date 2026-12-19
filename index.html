@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WinterGuard AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <h2>❄ WinterGuard AI</h2>
+
+  <nav>
+    <a href="#dashboard">📊 Dashboard</a>
+    <a href="#analysis">⚠️ Risk Analysis</a>
+    <a href="#alerts">🚨 Alerts</a>
+    <a href="#history">🕘 Search History</a>
+  </nav>
+</aside>
+
+<main>
+  <div id="dashboard">
+    <h1>Weather Risk Dashboard</h1>
+    <p class="muted">Intelligent weather monitoring system</p>
+
+    <form id="search">
+      <input id="city" placeholder="Enter city name"
+             value="Coimbatore" required>
+      <button type="submit">Check Risk</button>
+    </form>
+
+    <p id="status">Ready to monitor weather</p>
+
+    <div class="cards">
+      <div class="card">
+        <span>🌡️ Temperature</span>
+        <h2 id="temp">--</h2>
+      </div>
+
+      <div class="card">
+        <span>💧 Humidity</span>
+        <h2 id="humidity">--</h2>
+      </div>
+
+      <div class="card">
+        <span>💨 Wind Speed</span>
+        <h2 id="wind">--</h2>
+      </div>
+
+      <div class="card">
+        <span>⚠️ Risk Level</span>
+        <h2 id="risk">--</h2>
+      </div>
+    </div>
+  </div>
+
+  <section id="analysis">
+    <h2>Risk Analysis</h2>
+
+    <div class="gauge" id="gauge">
+      <div class="gauge-inner">
+        <strong id="score">--</strong>
+        <small>Risk Score</small>
+      </div>
+    </div>
+
+    <p id="riskText">Waiting for weather data</p>
+  </section>
+
+  <section id="alerts">
+    <h2>🚨 Weather Alerts</h2>
+    <p id="alert">Search for a city to check alerts.</p>
+
+    <h3>Safety Recommendations</h3>
+    <ul id="recommendations">
+      <li>Waiting for risk analysis.</li>
+    </ul>
+  </section>
+
+  <section id="history">
+    <h2>🕘 Search History</h2>
+    <div id="historyList"></div>
+    <button id="clearHistory">Clear History</button>
+  </section>
+
+  <section>
+    <h2>📋 Weather Details</h2>
+    <pre id="result">No data loaded.</pre>
+  </section>
+</main>
+
+<button id="chatToggle" class="chat-toggle">🤖 AI Assistant</button>
+
+<div id="chatBox" class="chat-box" hidden>
+  <div class="chat-header">
+    <strong>WinterGuard Assistant</strong>
+    <button id="closeChat">✕</button>
+  </div>
+
+  <div id="messages">
+    <p>Assistant: Hello! AI integration is coming soon.</p>
+  </div>
+
+  <form id="chatForm">
+    <input id="chatInput" placeholder="Ask a question..." required>
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
