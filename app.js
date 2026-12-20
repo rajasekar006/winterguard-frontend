@@ -57,8 +57,8 @@ if (searchForm) {
 
             // Fetch weather from backend
             const response = await fetch(
-                "/api/weather?city=" + encodeURIComponent(city)
-            );
+    "http://localhost:5000/api/weather?city=" + encodeURIComponent(city)
+);
 
             if (!response.ok) {
                 throw new Error(
